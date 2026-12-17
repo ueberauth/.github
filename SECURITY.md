@@ -1,15 +1,30 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+This policy applies to every repository in the organization that does not have its own `SECURITY.md`.
 
-### Elixir and Erlang/OTP
+## Reporting a vulnerability
 
-We do our best to follow [Elixir Compatibility and Deprecations][1], we are
-committed to only support the latest version of Elixir.
+Please do not open a public issue, discussion, or pull request for a security problem.
 
-## Reporting a Vulnerability
+Report it privately through GitHub: open the **Security** tab of the affected repository and choose
+**Report a vulnerability**. Only the maintainers can see the report.
 
-You can report a vulnerability by contacting us via [Vulnerability Disclosure Discussion][2]
+If you cannot use GitHub and the project is a package published on Hex.pm, you can report to the
+[Erlang Ecosystem Foundation CNA](https://cna.erlef.org/contact), which can assign CVE identifiers and help
+coordinate disclosure.
 
-[1]: https://hexdocs.pm/elixir/compatibility-and-deprecations.html
-[2]: https://github.com/ueberauth/ueberauth/discussions/categories/vulnerability-disclosure
+A useful report says which package and version you tested, where the problem is in the code, how to reproduce it, and
+what an attacker could do with it. A small failing test is ideal. Please use placeholder values, never real
+credentials, secrets, or personal data.
+
+## Supported versions
+
+Security fixes are made to the latest release of each package. Older versions are not patched; if you cannot upgrade,
+tell us why in your report so we understand your situation. We follow
+[Elixir's compatibility and deprecation policy](https://hexdocs.pm/elixir/compatibility-and-deprecations.html) and
+support only recent Elixir versions.
+
+## What to expect
+
+The maintainers will acknowledge the report, work with you on a fix, and credit you in the advisory if you wish.
+Please give us reasonable time to release a fix before disclosing the issue publicly.
